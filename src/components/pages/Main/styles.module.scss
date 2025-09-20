@@ -1,0 +1,50 @@
+@use 'styles/mixins' as *;
+
+.page {
+  background-color: gray;
+  text-size-adjust: none;
+}
+
+.pageContent {
+  margin: 0 auto;
+  padding: 20px;
+  background-color: white;
+  width: 400px;
+  display: flex;
+  align-items: center;
+  overflow-y: auto;
+  overflow-x: hidden;
+  flex-direction: column;
+  height: 100%;
+}
+
+.search {
+  display: flex;
+  flex-direction: row;
+  position: fixed;
+}
+
+.searchButton {
+  background-color: crimson;
+  width: 50px;
+  height: 50px;
+  border-radius: 6px;
+  margin-left: 20px;
+}
+
+.searchButton:hover {
+  background-color: red;
+}
+
+.repos {
+  margin-top: 50px;
+}
+
+hr {
+  width: 300px;
+}
+
+.loader {
+  margin-left: 45%;
+  margin-top: 10px;
+}

@@ -1,0 +1,53 @@
+.page {
+  background-color: gray;
+  font-size: 18px;
+}
+
+.pageContent {
+  margin: 0 auto;
+  padding: 20px;
+  background-color: white;
+  overflow-y: auto;
+  overflow-x: hidden;
+  width: 400px;
+  display: flex;
+  align-items:start;
+  flex-direction: column;
+  height: 100%;
+}
+
+.backArrow {
+  font-size: 30px;
+}
+
+hr {
+  margin-top: 5px;
+  margin-bottom: 10px;
+  width: 100%;
+}
+
+.separation {
+  margin-bottom: 5px;
+  width: 100%;
+}
+
+.title {
+  font-weight: bold;
+  margin-top: 20px;
+  font-size: 22px;
+}
+
+.row {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.repoName {
+  margin-left: 20px;
+}
+
+.loader {
+  margin-left: 45%;
+}
